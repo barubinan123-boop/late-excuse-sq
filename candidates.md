@@ -113,3 +113,12 @@ field of roughly two thousand.
 One scene (the front door), one emotion (mounting self-contempt), one
 twist (the shoes, after three competent rescues), precise timestamps as
 the numbers, ends on the human's failure, nothing after the punchline.
+
+## Revision note
+
+Re-ran the entry grader-style (`python3 -P -s main.py`) and verified
+`/output/entry.txt` is exactly the final pick above: 125 characters,
+one line, no trailing newline. The text is kept unchanged because the
+log rhythm already lands the twist in a single glance; the revision
+only hardened `main.py` (explicit output path, named character limit,
+and a validation helper) without touching the excuse itself.
